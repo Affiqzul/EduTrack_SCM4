@@ -1,0 +1,12 @@
+CI ID,Configuration Item,File Path,Owner,Version,Status
+CI-001,Software Requirements Specification,docs/requirements.md,Project Manager,1.0,Planned
+CI-002,System Design Document,docs/system-design.md,System Architect,1.0,Planned
+CI-003,System Architecture Diagram,docs/design/architecture.png,System Architect,1.0,Planned
+CI-004,Entity Relationship Diagram,docs/design/erd.png,System Architect,1.0,Planned
+CI-005,Use Case Diagram,docs/design/use-case.png,System Architect,1.0,Planned
+CI-006,Application logic,src/app.js,Lead Developer,1.0,Planned
+CI-007,User interface,src/index.html,Lead Developer,1.0,Planned
+CI-008,Style sheet,src/styles.css,Lead Developer,1.0,Planned
+CI-009,CI workflow (YAML),.github/workflows/ci.yml,QA Lead,1.0,Planned
+CI-010,Test cases,tests/test-cases.md,QA Lead,1.0,Planned
+CI-011,Change log,docs/change-log.csv,Configuration Manager,1.0,Planned
